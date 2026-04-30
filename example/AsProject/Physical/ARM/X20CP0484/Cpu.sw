@@ -8,5 +8,7 @@
   <TaskClass Name="Cyclic#6" />
   <TaskClass Name="Cyclic#7" />
   <TaskClass Name="Cyclic#8" />
-  <Libraries />
+  <Libraries>
+    <LibraryObject Name="DirIOWrap" Source="Libraries.Loupe.DirIOWrap.lby" Memory="UserROM" Language="ANSIC" Debugging="true" />
+  </Libraries>
 </SwConfiguration>
